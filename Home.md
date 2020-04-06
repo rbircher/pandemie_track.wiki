@@ -1,4 +1,4 @@
-Whatch on the [help wanted page](https://github.com/rbircher/pandemie_track/wiki/Help-wanted) how you can contribute.
+**Whatch on the [help wanted page](https://github.com/rbircher/pandemie_track/wiki/Help-wanted) how you can contribute.**
 
 # The Idea
 
